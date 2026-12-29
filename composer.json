@@ -33,6 +33,9 @@
         "filament/filament": "^4.13|^5.8",
         "illuminate/support": "^12.0|^13.0"
     },
+    "conflict": {
+        "livewire/livewire": ">=4.3.2 <4.4.14"
+    },
     "require-dev": {
         "larastan/larastan": "^3.0",
         "orchestra/testbench": "^10.0|^11.0",
