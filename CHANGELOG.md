@@ -2,7 +2,7 @@
 
 All notable changes to Broadquill Lite are listed here. The project follows [Semantic Versioning](https://semver.org/).
 
-## Unreleased
+## 1.0.1 - 2026-12-30
 
 ### Security
 
