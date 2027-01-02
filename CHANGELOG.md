@@ -2,6 +2,12 @@
 
 All notable changes to Broadquill Lite are listed here. The project follows [Semantic Versioning](https://semver.org/).
 
+## 1.0.1 - 2026-12-30
+
+### Security
+
+- `livewire/livewire` 4.3.2 to 4.4.13 can no longer be installed together with this package (remote code execution through paginated components, [GHSA-cj62-77f8-5j8p](https://github.com/advisories/GHSA-cj62-77f8-5j8p)). On an existing install run `composer update livewire/livewire`.
+
 ## 1.0.0 - 2026-10-17
 
 First release.
